@@ -1,0 +1,125 @@
+/* ================= MAIN SECTION ================= */
+.MainBox {
+  padding: clamp(50px, 6vw, 90px) clamp(20px, 5vw, 80px);
+  background-color: #ffffff;
+  text-align: center;
+}
+
+
+/* ================= Top Heading ================= */
+.top h3 {
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 10px;
+}
+
+.top p {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0 0 50px;
+}
+
+
+/* ================= Cards Layout (GRID — better than flex) ================= */
+.CardDiv {
+  display: grid;
+
+  /* auto responsive columns */
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+
+  gap: 30px; /* PERFECT spacing between cards */
+}
+
+
+/* ================= Single Card ================= */
+.card1 {
+  background-color: #eef2ff;
+  border-radius: 16px;
+
+  padding: 20px;
+  text-align: left;
+
+  transition: all 0.3s ease;
+  cursor: pointer;
+
+  /* prevents overlap & keeps height clean */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+
+/* ================= Doctor Image ================= */
+.card1 img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 14px;
+}
+
+
+/* ================= Available Badge ================= */
+.card1 span {
+  color: #16a34a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.card1 span::before {
+  content: "● ";
+}
+
+
+/* ================= Doctor Name ================= */
+.card1 h5 {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 8px 0 6px;
+  color: #111827;
+}
+
+
+/* ================= Specialization ================= */
+.card1 p {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0 0 6px;
+}
+
+
+/* ================= Hover Effect ================= */
+.card1:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ================= Button ================= */
+.more-btn {
+
+  padding: 12px 28px;
+  font-size: 14px;
+  font-weight: 600;
+
+  background-color: #6f7593;
+  color: white;
+
+  border: none;
+  border-radius: 30px;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.more-btn:hover {
+  background-color: #9095ae;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(100, 105, 126, 0.35);
+}
+
+.more-btn:active {
+  transform: scale(0.97);
+}

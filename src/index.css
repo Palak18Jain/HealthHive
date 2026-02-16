@@ -1,0 +1,103 @@
+/* ================= GLOBAL RESET ================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* ================= ROOT VARIABLES (theme colors) ================= */
+:root {
+  --primary: #5a6dfc;
+  --primary-dark: #4657f0;
+
+  --text-main: #1f2d3d;
+  --text-light: #6b7280;
+
+  --bg-main: #f6f8fc;
+  --card-bg: #ffffff;
+
+  --border: #e5e7eb;
+}
+
+
+/* ================= BODY ================= */
+body {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+
+  line-height: 1.6;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+/* ================= ROOT APP CONTAINER ================= */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* ================= DEFAULT ELEMENTS ================= */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  outline: none;
+  background: none;
+}
+
+input,
+textarea {
+  font-family: inherit;
+  outline: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+/* ================= SCROLLBAR (modern look) ================= */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af;
+}
+
+
+/* ================= UTILITY CLASSES ================= */
+.container {
+  width: min(1200px, 92%);
+  margin: auto;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.flex {
+  display: flex;
+}
+
+.grid {
+  display: grid;
+}

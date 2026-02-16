@@ -1,0 +1,159 @@
+/* ================= PAGE ================= */
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f6f9ff;
+}
+
+
+/* ================= LAYOUT ================= */
+
+.DoctorSectionWrapper {
+  display: flex;
+  gap: 30px;
+  padding: 0 30px 40px;
+}
+
+
+/* ================= LEFT SIDE ================= */
+
+.leftside {
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* buttons */
+.leftside button {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #dbe4ff;
+  background: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  text-align: left;
+  transition: all 0.25s ease;
+}
+
+.leftside button.active {
+  background: #5a7acd;
+  color: white;
+}
+
+.leftside button:hover {
+  background: #7b8fba;
+  transform: translateX(4px);
+}
+
+
+/* ================= RIGHT SIDE GRID ================= */
+
+.CardDiv {
+  flex: 1;
+
+  /* ✅ FIXED */
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 22px;
+}
+
+
+/* ================= DOCTOR CARD ================= */
+
+.card1 {
+  background: #eef3ff;
+  border-radius: 14px;
+  padding: 18px;
+  text-align: center;
+  transition: 0.3s;
+  cursor: pointer;
+  border: 1px solid #e0e7ff;
+}
+
+.card1:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card1 img {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card1 h5 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.card1 p {
+  font-size: 13px;
+  color: #555;
+}
+
+
+/* =================================================
+   ✅ ONLY WHEN SCREEN IS SMALL (mobile)
+   ================================================= */
+
+@media (max-width: 600px) {
+
+  /* hide sidebar */
+  .leftside {
+    display: none;
+  }
+
+  /* cards take full width */
+  .CardDiv {
+    grid-template-columns: 1fr;
+  }
+
+  /* wrapper vertical */
+  .DoctorSectionWrapper {
+    flex-direction: column;
+  }
+
+}
+/* ================= MOBILE DROPDOWN ================= */
+
+.mobileDropdown {
+  display: none;
+  margin-left: auto;
+  margin-bottom: 15px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #dbe4ff;
+  background: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ================= MOBILE VIEW ================= */
+
+@media (max-width: 600px) {
+
+  .DoctorSectionWrapper {
+    flex-direction: column;
+  }
+
+  /* hide sidebar */
+  .leftside {
+    display: none;
+  }
+
+  /* show dropdown top-right */
+  .mobileDropdown {
+    display: block;
+    align-self: flex-end;
+    margin-top: 20px;
+  }
+
+  /* cards full width */
+  .CardDiv {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}

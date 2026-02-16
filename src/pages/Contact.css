@@ -1,0 +1,121 @@
+/* ========= PAGE BASE ========= */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #ffffff;
+  color: #1f2d3d;
+}
+
+/* ========= MAIN WRAPPER ========= */
+.main {
+  padding: 50px 80px;
+  max-width: 1100px;   /* keeps content centered & compact */
+  margin: 0 auto;
+}
+
+/* ========= TITLE ========= */
+.Top {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.Top h4 {
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* ========= LAYOUT ========= */
+.middle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;   /* 🔥 closer spacing between image & text */
+}
+
+/* ========= LEFT IMAGE ========= */
+.leftDiv {
+  flex: 1;
+}
+
+.leftDiv img {
+  width: 100%;
+  max-width: 480px;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* ========= RIGHT CONTENT ========= */
+.rightDiv {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* headings */
+.rightDiv h5 {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-top: 12px;
+}
+
+/* paragraph text */
+.rightDiv p {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+  margin: 2px 0;
+}
+
+/* phone/email spacing */
+.mid {
+  margin-top: 8px;
+}
+
+/* careers spacing */
+.last {
+  margin-top: 18px;
+}
+
+/* ========= BUTTON ========= */
+.jobbtn {
+  margin-top: 14px;
+  padding: 10px 22px;
+  background: #fff;
+  border: 1px solid #1f2d3d;
+  border-radius: 4px;
+  font-size: 13px;
+  cursor: pointer;
+  width: fit-content;
+  transition: all 0.3s ease;
+}
+
+.jobbtn:hover {
+  background: #1f2d3d;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* ========= RESPONSIVE ========= */
+@media (max-width: 900px) {
+  .main {
+    padding: 30px 20px;
+  }
+
+  .middle {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .leftDiv img {
+    max-width: 100%;
+  }
+
+  .rightDiv {
+    text-align: center;
+    align-items: center;
+  }
+}

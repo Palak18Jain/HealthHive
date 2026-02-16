@@ -1,0 +1,186 @@
+/* ================= OUTER WRAPPER ================= */
+.box1 {
+  width: 100%;
+  margin: 60px 0;
+}
+
+
+/* ================= BLUE CARD ================= */
+.MainDiv1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: linear-gradient(135deg, #4f6df5, #5b7cff);
+  color: white;
+
+  padding: 40px 70px;
+  border-radius: 16px;
+
+  margin: 40px 80px;
+
+  position: relative;
+  overflow: hidden; /* cleaner than visible */
+}
+
+
+/* ================= LEFT TEXT ================= */
+.left0 {
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* all start same line */
+  gap: 14px; /* equal spacing */
+}
+
+.left0 h3,
+.left0 h4 {
+  margin: 0;   /* remove default margin causing shift */
+}
+
+.left0 h3 {
+  font-size: 38px;
+  font-weight: 700;
+}
+
+.left0 h4 {
+  font-size: 26px;
+  font-weight: 600;
+}
+
+
+/* ================= BUTTON ================= */
+.cta-btn {
+  background: white;
+  color: #4f6df5;
+
+  border: none;
+  border-radius: 30px;
+
+  padding: 12px 28px;
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.cta-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ================= RIGHT IMAGE ================= */
+.right {
+  position: absolute;
+  right: 60px;
+  top: 50%;
+  transform: translateY(-50%); /* perfect vertical center */
+}
+
+.right img {
+  height: 240px;
+  width: auto;
+  object-fit: contain;
+}
+
+
+/* ================= TABLET ================= */
+@media (max-width: 1024px) {
+  .MainDiv1 {
+    padding: 35px 40px;
+    margin: 30px 40px;
+  }
+
+  .left0 h3 {
+    font-size: 32px;
+  }
+
+  .left0 h4 {
+    font-size: 22px;
+  }
+
+  .right img {
+    height: 220px;
+  }
+}
+
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+  .MainDiv1 {
+    flex-direction: column;
+    text-align: center;
+    padding: 35px 25px;
+    margin: 20px;
+  }
+
+  .left0 {
+    max-width: 100%;
+  }
+
+  .right {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    margin-top: 20px;
+  }
+
+  .right img {
+    height: 200px;
+  }
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+
+  .MainDiv1 {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 40px 20px;
+    margin: 20px;
+    gap: 25px;
+  }
+
+  /* center text block */
+  .left0 {
+    align-items: center;
+    max-width: 100%;
+  }
+
+  .left0 h3 {
+    font-size: 26px;
+  }
+
+  .left0 h4 {
+    font-size: 18px;
+  }
+
+  /* button center */
+  .cta-btn {
+    width: fit-content;
+  }
+
+  /* remove absolute for mobile */
+  .right {
+    position: relative;
+    top: auto;
+    right: auto;
+    transform: none;
+
+    display: flex;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .right img {
+    height: 180px;
+  }
+}
+

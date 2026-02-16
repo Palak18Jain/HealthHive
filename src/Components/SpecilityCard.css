@@ -1,0 +1,74 @@
+/* ===== Main Section (WHITE background) ===== */
+.Main {
+  background-color: #ffffff;   /* white */
+  padding: 80px 60px;
+  text-align: center;
+}
+
+
+/* ===== Heading ===== */
+.TopDiv h3 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.TopDiv p {
+  font-size: 14px;
+  color: #6b7280;
+  max-width: 550px;
+  margin: 0 auto 50px;
+  line-height: 1.6;
+}
+
+
+/* ===== Cards container ===== */
+.BottomDiv {
+  display: flex;
+  justify-content: center;
+  gap: 45px;
+  flex-wrap: wrap;
+}
+
+
+/* ===== Card ===== */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+
+/* ===== Blue circle background ===== */
+.card img {
+  width: 95px;
+  height: 95px;
+
+  border-radius: 50%;
+  padding: 18px;
+
+  background-color: #4f6df5;   /* BLUE background */
+  object-fit: fill;
+}
+
+
+/* text */
+.card p {
+  margin-top: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+
+/* ===== Hover effect ===== */
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card:hover img {
+  background-color: #3651e3;   /* darker blue on hover */
+}

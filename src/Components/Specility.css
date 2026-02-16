@@ -1,0 +1,123 @@
+/* ===== HERO CONTAINER ===== */
+.MainDiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+
+  background: linear-gradient(135deg, #4f6df5, #5b7cff);
+  color: white;
+
+  padding: clamp(40px, 6vw, 90px); /* responsive padding */
+  border-radius: 18px;
+
+  margin: clamp(20px, 4vw, 60px);
+  overflow: hidden;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ===== LEFT SIDE ===== */
+.LeftDiv {
+  flex: 1;
+  max-width: 550px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* same start point */
+
+  gap: 22px; /* consistent spacing between h1, p, button */
+}
+
+
+/* heading */
+.LeftDiv h1 {
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 800;
+  line-height: 1.2;
+  margin: 0; /* remove default margin */
+}
+
+
+/* paragraph */
+.LeftDiv p {
+  font-size: clamp(14px, 1.5vw, 16px);
+  line-height: 1.8;
+  color: #e6e9ff;
+  margin: 0; /* remove default margin */
+}
+
+
+/* button */
+.LeftDiv button {
+  display: inline-block;
+  align-self: flex-start;
+
+  background: white;
+  color: #4f6df5;
+
+  border: none;
+  padding: 14px 32px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  border-radius: 40px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+/* hover animation */
+.LeftDiv button:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+/* ===== RIGHT IMAGE ===== */
+.RightDiv {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+ 
+}
+
+.RightDiv img {
+  width: 100%;
+  max-width: 420px;
+  height: auto; /* responsive */
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+
+/* ===== TABLET ===== */
+@media (max-width: 900px) {
+  .MainDiv {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .LeftDiv {
+    max-width: 100%;
+  }
+
+  .RightDiv img {
+    max-width: 320px;
+  }
+}
+
+
+/* ===== MOBILE ===== */
+@media (max-width: 500px) {
+  .MainDiv {
+    border-radius: 12px;
+    padding: 30px 20px;
+  }
+
+  .LeftDiv button {
+    width: 100%;
+  }
+}

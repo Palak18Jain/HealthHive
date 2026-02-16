@@ -1,0 +1,145 @@
+/* ===== PAGE CENTERING ===== */
+.signup-wrapper {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: #f7f9fc;
+  font-family: "Segoe UI", sans-serif;
+}
+
+
+/* ===== CARD BOX ===== */
+.box1 {
+  width: 420px;
+  background: #ffffff;
+
+  padding: 40px 45px;
+
+  border-radius: 18px;
+
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* ===== TITLE ===== */
+.box1 h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  color: #1f2d3d;
+}
+
+
+/* ===== SUBTITLE ===== */
+.subtitle {
+  margin-top: 8px;
+  margin-bottom: 30px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+
+/* ===== FORM ===== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+
+/* ===== LABEL ===== */
+label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+}
+
+
+/* ===== INPUT ===== */
+input {
+  padding: 11px 12px;
+
+  border-radius: 7px;
+  border: 1px solid #e5e7eb;
+
+  font-size: 14px;
+
+  outline: none;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #5a6dfc;
+  box-shadow: 0 0 0 2px rgba(90, 109, 252, 0.15);
+}
+
+
+/* ===== BUTTON ===== */
+.signup-btn {
+  margin-top: 15px;
+
+  padding: 12px;
+
+  background: #5a6dfc;
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.signup-btn:hover {
+  background: #4657f0;
+}
+
+
+/* ===== LOGIN TEXT ===== */
+.login-text {
+  text-align: center;
+  margin-top: 22px;
+
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.login-text span {
+  color: #5a6dfc;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.login-text span:hover {
+  text-decoration: underline;
+}
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 500px) {
+  .box1 {
+    width: 90%;
+    padding: 30px;
+  }
+}
+.profileBox {
+  cursor: pointer;
+  font-size: 18px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  background: #eef3ff;
+  transition: 0.3s;
+}
+
+.profileBox:hover {
+  background: #d6e4ff;
+}
+

@@ -1,0 +1,13 @@
+/* ================= MIDDLE WRAPPER ================= */
+.midbox {
+  min-height: 100vh;          /* full screen height */
+  width: 100%;
+
+  display: flex;
+  justify-content: center;    /* horizontal center */
+  align-items: center;        /* vertical center */
+
+  padding: 40px 20px;         /* mobile spacing */
+
+  background: #f6f8ff;        /* soft light background (optional) */
+}

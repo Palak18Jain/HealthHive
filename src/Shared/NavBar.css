@@ -1,0 +1,245 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+
+/* ============================= */
+/* ===== NAVBAR CONTAINER ===== */
+/* ============================= */
+.navbar {
+  height: 100px;              /* ✅ clean professional height */
+  padding: 0 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+
+/* ============================= */
+/* ===== LOGO ===== */
+/* ============================= */
+.logo {
+  font-size: 20px;
+  font-weight: 700;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+
+/* ============================= */
+/* ===== LINKS ===== */
+/* ============================= */
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #1f2937;
+  font-size: 15px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.25s;
+}
+
+.nav-links a:hover {
+  color: #2563eb;
+}
+
+/* underline animation */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: #2563eb;
+  transition: 0.25s;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+
+/* ============================= */
+/* ===== RIGHT SECTION ===== */
+/* ============================= */
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+
+/* ============================= */
+/* ===== SIGNUP BUTTON ===== */
+/* ============================= */
+.signup-btn {
+  padding: 6px 14px;
+  background: #4f6df5;
+  color: white;
+  border: none;
+  border-radius: 18px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.signup-btn:hover {
+  background: #3651e3;
+}
+
+
+/* ============================= */
+/* ===== PROFILE WRAPPER ===== */
+/* ============================= */
+.profile-wrapper {
+  position: relative;
+}
+
+
+/* ============================= */
+/* ===== PROFILE ICON ===== */
+/* ============================= */
+.profile-icon {
+  font-size: 22px;
+  cursor: pointer;
+  padding: 6px;
+  border-radius: 50%;
+  transition: 0.2s;
+  height: 30px;
+}
+
+.profile-icon:hover {
+  background: #e0ecff;   /* light blue */
+}
+
+
+/* ============================= */
+/* ===== DROPDOWN ===== */
+/* ============================= */
+.dropdown-menu {
+  position: absolute;
+ 
+
+  /* ✅ shows BELOW navbar now */
+  top: 100%;
+  margin-top: 10px;
+
+  right: 0;
+
+  background: white;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+
+  min-width: 120px;
+  padding: 6px 15px;
+
+  display: flex;
+  flex-direction: column;
+
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  z-index: 1000;
+}
+
+
+/* dropdown items */
+.dropdown-menu button {
+  padding: 10px 30px;
+  border: none;
+  background: none;
+  text-align: left;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+
+/* ===== Custom colors ===== */
+.dropdown-menu button:nth-child(1) {
+  color: #2563eb;   /* Profile blue */
+}
+
+.dropdown-menu button:nth-child(2) {
+  color: #7c3aed;   /* My Appointment purple */
+}
+
+.dropdown-menu button:last-child {
+  color: #ef4444;   /* Logout red */
+}
+
+.dropdown-menu button:hover {
+  background: #f3f4f6;
+}
+
+
+/* ============================= */
+/* ===== HAMBURGER ===== */
+/* ============================= */
+.hamburger {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+
+/* ============================= */
+/* ===== MOBILE ===== */
+/* ============================= */
+@media (max-width: 768px) {
+  .logo {
+  font-size: 18px;
+  font-weight: 700;
+  margin-left: 0%;
+  margin-right: 10px;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+  .hamburger {
+    display: block;
+    
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    z-index: 9999;
+    gap: 16px;
+
+    position: absolute;
+    top: 60px;
+    right: 12px;
+
+    background: none;
+    padding: 16px;
+    border-radius: 10px;
+
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}

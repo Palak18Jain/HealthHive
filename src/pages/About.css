@@ -1,0 +1,136 @@
+/* ============ PAGE BASE ============ */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #ffffff;
+  color: #222;
+}
+
+/* main wrapper */
+.main {
+  padding: 40px 80px;
+}
+
+/* ============ TOP TITLE ============ */
+.Top {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.Top h4 {
+  margin-bottom: 60px;
+  font-size: 22px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color: #1f2d3d;
+}
+
+/* ============ MIDDLE SECTION ============ */
+.middle {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+/* left image */
+.leftDiv {
+  flex: 1;
+}
+
+.leftDiv img {
+  width: 100%;
+  max-width: 380px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* right content */
+.rightDiv {
+  flex: 2;
+ 
+}
+
+.rightDiv p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 18px;
+}
+
+/* vision heading */
+.rightDiv span {
+  font-weight: 700;
+  display: block;
+  margin-bottom: 8px;
+  color: #111;
+}
+
+/* ============ WHY CHOOSE US ============ */
+.DownDiv h5 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* row layout */
+.DownDivRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid #e6e6e6;
+}
+
+/* feature boxes */
+.Div1,
+.Div2,
+.Div3 {
+  padding: 30px;
+  border-right: 1px solid #e6e6e6;
+}
+
+/* remove last border */
+.Div3 {
+  border-right: none;
+}
+
+/* heading style */
+.DownDivRow h3 {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+/* paragraph */
+.DownDivRow p {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ============ HOVER EFFECT (nice touch) ============ */
+.Div1:hover,
+.Div2:hover,
+.Div3:hover {
+  background: #f6f9ff;
+  transition: 0.3s;
+}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 900px) {
+  .middle {
+    flex-direction: column;
+  }
+
+  .DownDivRow {
+    grid-template-columns: 1fr;
+  }
+
+  .Div1,
+  .Div2,
+  .Div3 {
+    border-right: none;
+    border-bottom: 1px solid #e6e6e6;
+  }
+}

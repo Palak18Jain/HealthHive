@@ -1,0 +1,117 @@
+/* ================= MAIN FOOTER ================= */
+.MainFooterCard {
+  width: 100%;
+  background: #ffffff;
+
+  padding: 70px 120px 30px;
+
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr; /* logo wider */
+  gap: 100px;
+
+  font-family: "Inter", sans-serif;
+  color: #6b7280;
+}
+
+
+/* ================= LEFT (LOGO + TEXT) ================= */
+.LeftD {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  
+ 
+  
+}
+
+.LeftD h3 {
+
+  font-size: 30px;
+  font-weight: 800;
+  color: #2563eb;  /* blue like screenshot */
+}
+
+.para {
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 520px;
+  color: #6b7280;
+}
+
+
+/* ================= HEADINGS ================= */
+.MidDiv h3,
+.RightDiv h3 {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #111827;
+  margin-bottom: 14px;
+}
+
+
+/* ================= LINKS ================= */
+.MidDiv,
+.RightDiv {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.RightDiv {
+   margin-bottom: 120px;
+}
+.MidDiv p,
+.RightDiv p {
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.MidDiv p:hover {
+  color: #2563eb;
+  transform: translateX(4px);
+}
+
+
+/* ================= DIVIDER ================= */
+.bottomfooter {
+  grid-column: 1 / -1;
+
+  margin-top: 10px;
+  padding-top: 18px;
+
+  border-top: 1px solid #e5e7eb;
+
+  text-align: center;
+  font-size: 13px;
+  color: #9ca3af;
+}
+/* ================= TABLET ================= */
+@media (max-width: 900px) {
+  .MainFooterCard {
+    padding: 70px 50px;
+    gap: 70px;
+  }
+}
+
+
+/* ================= MOBILE ================= */
+@media (max-width: 600px) {
+  .MainFooterCard {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 60px 24px;
+    text-align: center;
+  }
+
+  .LeftD,
+  .MidDiv,
+  .RightDiv {
+    align-items: center;
+  }
+
+  .para {
+    max-width: 100%;
+  }
+}
